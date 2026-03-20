@@ -1,0 +1,1 @@
+Willkommen im Wiki. Hier werden alle wichtigen Infos detailliert und ausführlich zusammengefasst. Ach komm das flaubt eh keiner, natürlich sind wir viel zu faul hier wirklich was praktisches zu schreiben

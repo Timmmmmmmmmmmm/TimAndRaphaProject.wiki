@@ -1,1 +1,1 @@
-Willkommen im Wiki. Hier werden alle wichtigen Infos detailliert und ausführlich zusammengefasst. Ach komm das flaubt eh keiner, natürlich sind wir viel zu faul hier wirklich was praktisches zu schreiben
+Willkommen im Wiki. Hier werden alle unwichtigen Infos detailliert und didaktisch reduziert zusammengefasst. Ach komm das glaubt eh keiner, natürlich sind wir viel zu faul hier wirklich was praktisches zu schreiben
